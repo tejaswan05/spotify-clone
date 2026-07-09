@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+
+            background-color: #000000;
+        }
+
+        .navbox {
+
+            background-color: rgb(11, 10, 10);
+        }
+
+        .nav {
+            position: relative;
+
+
+            color: rgb(242, 238, 238);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            justify-content: space-between;
+
+
+
+
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+
+
+        }
+
+        .homeicon:hover {
+            background-color: #b3b3b342;
+        }
+
+        .homeicon {
+
+            border: 1px solid rgb(229, 226, 226);
+            padding: 7px;
+            border-radius: 50%;
+            background: #1f1f1f;
+
+        }
+
+        .searchbar {
+            background-color: rgba(11, 5, 5, 0);
+            color: white;
+
+            width: 404px;
+            height: 32px;
+            border: 0px;
+
+        }
+
+        .search:hover {
+
+            border: 1px solid rgb(229, 226, 226);
+            background-color: #b3b3b342;
+        }
+
+        .search {
+            display: flex;
+            position: relative;
+
+
+            align-items: center;
+            border-radius: 112px;
+            padding: 8px;
+            gap: 3px;
+            border: 1px solid none;
+            background: #1f1f1f;
+
+        }
+
+        .home {
+            display: flex;
+            justify-content: center;
+            margin-left: 4px;
+            gap: 9px;
+
+
+        }
+
+        .login {
+            height: 51px;
+            width: 102px;
+            border-radius: 29px;
+            font-size: 19px;
+        }
+
+        .left {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 1px;
+            gap: 25px;
+            margin-left: 20px;
+        }
+
+
+        .right {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            gap: 27px;
+            color: #b3b3b3;
+        }
+
+        .box1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-right: 10px;
+
+        }
+
+        .box11 {
+            padding: 5px;
+        }
+
+        a {
+            color: #b3b3b3;
+            transition: .2s;
+
+        }
+
+        a:hover {
+            color: white;
+            transform: scale(1.1);
+
+
+
+        }
+
+        .box2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+
+
+        }
+
+        @media screen and (max-width:1300px) {
+            .searchbar {
+                width: 100%;
+            }
+
+            .right {
+                gap: 0px;
+            }
+
+
+
+
+        }
+
+        .second {
+            position: relative;
+            display: flex;
+            margin: 6px;
+            height: calc(100vh - 60px);
+
+            gap: 5px;
+            color: white;
+
+
+
+        }
+
+        .st {
+            display: flex;
+            flex-direction: column;
+            border: 2px solid none;
+            border-radius: 12px;
+
+            width: 22%;
+            background-color: #121212;
+
+
+        }
+
+        .library {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 18px;
+
+        }
+
+        .plus:hover {
+            background-color: #2a2a2a;
+            cursor: pointer;
+        }
+
+        .plus {
+            display: flex;
+            border: 2px solid none;
+            border-radius: 25px;
+            padding: 9px;
+            background-color: #1f1f1f;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+
+        }
+
+
+        .playlist {
+
+            border: 2px solid none;
+            /* min-height:162px;
+    max-height: 50%; */
+            flex: 1;
+            min-height: 162px;
+            margin-top: 27px;
+
+            overflow: scroll;
+
+        }
+
+        .play1 {
+            display: flex;
+            flex-direction: column;
+
+            height: 127px;
+            gap: 10px;
+            padding-left: 17px;
+            margin: 10px;
+            justify-content: center;
+            font-size: 15px;
+            background-color: #1f1f1f;
+            border-radius: 10px;
+        }
+
+        .play1box p {
+            display: inline-block;
+            border: 2px solid whitesmoke;
+            padding: 3px 17px;
+            border-radius: 24px;
+            color: black;
+            background-color: white;
+
+        }
+
+        .footbox {
+            margin: auto;
+            background-color: #121212;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            padding: 26px;
+            border-radius: 12px;
+            padding-bottom: 10px;
+
+        }
+
+        .fotty {
+            font-size: 13px;
+            display: flex;
+            gap: 14px;
+        }
+
+        .cookies {
+
+            display: inline-block;
+            margin-top: 10px;
+            margin-left: 24px;
+            margin-top: 0px;
+            font-size: 14px;
+        }
+
+        .eng {
+            display: flex;
+            background-color: #121212;
+            align-items: center;
+            margin-left: 24px;
+            color: white;
+            padding: 5px 14px;
+            justify-content: center;
+            gap: 10px;
+            border: 1px solid #b3b3b3;
+            ;
+            border-radius: 30px;
+            margin: 30px;
+        }
+
+        .eng:hover {
+            border-color: white;
+            cursor: pointer;
+        }
+
+        .nd {
+            border: 2px solid none;
+            border-radius: 12px;
+            width: 78%;
+            background-color: #121212;
+            display: flex;
+            flex-direction: column;
+            color: white;
+            padding-left: 40px;
+
+
+        }
+
+        .trending {
+            margin: 23px 0px;
+            font-size: 26px;
+        }
+
+        .trendbox {
+            position: relative;
+
+
+        }
+
+        .trendsong {
+            display: flex;
+            flex-direction: row;
+            padding: 10px;
+
+            overflow-y: hidden;
+            scrollbar-width: none;
+        }
+
+        .songbox {
+            position: relative;
+            padding: 10px;
+
+        }
+
+        .songbox:hover {
+            opacity: 1;
+            background-color: #1f1f1f;
+        }
+
+        .playicon1 {
+            position: absolute;
+            border: 2px solid green;
+            bottom: 16px;
+            right: 14px;
+            opacity: 1;
+
+
+        }
+
+        .playicon {
+            position: absolute;
+            margin: -10px;
+            height: 100%;
+            width: 100%;
+            opacity: 0;
+
+        }
+
+        .songimg {
+            position: relative;
+
+
+        }
+
+
+        .playicon:hover {
+            opacity: 1;
+            transition: 1s cubic-bezier(0.53, 1.73, 0.18, 0.84);
+            ;
+
+        }
+
+        .poster {
+            object-fit: contain;
+        }
+
+        .nd img {
+            height: 171.5px;
+            width: 171.5px;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        .screenfoot {
+            display: none;
+        }
+
+
+        .player {
+            position: fixed;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            bottom: 10px;
+            right: 18px;
+            width: 78%;
+            height: 60px;
+            background-color: rgba(48, 226, 48, 0.717);
+            display: none;
+        }
+
+        .playerup {
+            position: absolute;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .playbox svg {
+            
+            width: 40px;
+            height: auto;
+        }
+        .play{
+            display: flex;
+            flex-direction: row;
+        }
+
+        .playerdown {
+            position: absolute;
+            bottom: 3px;
+            width: 100%;
+            margin: auto;
+
+        }
+
+        .playname {
+            width: 226px;
+        }
+
+        .line {
+            margin: auto;
+            width: 95%;
+            border: 2px solid rgb(219, 58, 18);
+        }
+
+        .dot {
+            position: absolute;
+            bottom: -2px;
+            left: 25px;
+            border: 5px solid rgb(90, 210, 10);
+            border-radius: 20px;
+
+        }
+         .playbox{
+            display: flex;
+         }
+
+
+        @media screen and (min-width: 501px) {
+            .screennav {
+                display: none;
+                ;
+            }
+        }
+
+        @media screen and (max-width:500px) {
+            .nav {
+
+                display: none;
+            }
+
+            .st {
+                display: none;
+            }
+
+            .screennav {
+                height: 56px;
+                background-color: #000000;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .nd {
+                width: 100%;
+                padding-left: 0px;
+                background-color: #121212;
+            }
+
+            .second {
+                margin: 0px;
+                height: auto;
+                gap: 0px;
+            }
+
+            .nd img {
+                height: 152px;
+                width: 152px;
+            }
+
+            .songbox {
+                padding: 8px;
+            }
+
+            .trendsong {
+                padding: 5px;
+            }
+
+            .trending {
+                margin: 8px 14px;
+                font-size: 20px;
+                margin: 8px 13px;
+                margin-top: 25px;
+            }
+
+            .trendname {
+
+                margin: 7px 0px;
+                font-size: 17px;
+                height: 40px;
+                width: 152px;
+                overflow-y: hidden;
+            }
+
+            .login {
+                height: 36px;
+
+                width: 96px;
+                font-size: 13px;
+            }
+
+            .screennav svg {
+                position: sticky;
+                height: auto;
+                width: 87px;
+                margin-left: 16px;
+            }
+
+            .screenright {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                margin-right: 32px;
+                gap: 14px;
+
+            }
+
+            .screenright svg {
+                width: 23px;
+            }
+
+            .screenfoot {
+                height: 70px;
+                width: 100%;
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                position: fixed;
+                justify-content: space-around;
+                bottom: 0px;
+                background-color: #040404;
+                font-size: 11px;
+            }
+
+            .footybox {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 2px;
+                color: #b3b3b3;
+
+            }
+
+            .footybox:hover {
+                transition: .2s ease-in;
+                color: white;
+                transform: scale(1.2);
+            }
+
+            .footybox svg {
+
+                width: 24px;
+                height: 24px;
+            }
+
+            .footybox svg:hover {
+                transition: .2s ease-in;
+                fill: white;
+                transform: scale(1.2);
+            }
+
+            .footybox:hover {
+                background-color: #48ee6a46;
+            }
+
+            .player {
+                right: 0px;
+                width: 100%;
+                height: 72px;
+                bottom: 70px;
+            }
+
+            .playname {
+                margin-left: 15px;
+                width: 161px;
+            }
+            .playbox{
+                display: flex;
+            }
+
+            .dot {
+                left: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbox">
+            <div class="nav">
+                <div class="left">
+                    <div>
+                        <svg role="img" viewBox="0 0 24 24" class="e-10451-logo" fill="white" aria-label="Spotify"
+                            aria-hidden="false" height="32" data-encore-id="logoSpotify"
+                            style="--encore-logo-fill-color: var(--decorative-base);">
+                            <title>Spotify</title>
+                            <path
+                                d="M13.427.01C6.805-.253 1.224 4.902.961 11.524.698 18.147 5.853 23.728 12.476 23.99c6.622.263 12.203-4.892 12.466-11.514S20.049.272 13.427.01m5.066 17.579a.717.717 0 0 1-.977.268 14.4 14.4 0 0 0-5.138-1.747 14.4 14.4 0 0 0-5.42.263.717.717 0 0 1-.338-1.392c1.95-.474 3.955-.571 5.958-.29 2.003.282 3.903.928 5.647 1.92a.717.717 0 0 1 .268.978m1.577-3.15a.93.93 0 0 1-1.262.376 17.7 17.7 0 0 0-5.972-1.96 17.7 17.7 0 0 0-6.281.238.93.93 0 0 1-1.11-.71.93.93 0 0 1 .71-1.11 19.5 19.5 0 0 1 6.94-.262 19.5 19.5 0 0 1 6.599 2.165c.452.245.62.81.376 1.263m1.748-3.551a1.147 1.147 0 0 1-1.546.488 21.4 21.4 0 0 0-6.918-2.208 21.4 21.4 0 0 0-7.259.215 1.146 1.146 0 0 1-.456-2.246 23.7 23.7 0 0 1 8.034-.24 23.7 23.7 0 0 1 7.657 2.445c.561.292.78.984.488 1.546m13.612-.036-.832-.247c-1.67-.495-2.14-.681-2.14-1.353 0-.637.708-1.327 2.264-1.327 1.539 0 2.839.752 3.51 1.31.116.096.24.052.24-.098V6.935c0-.097-.027-.15-.098-.203-.83-.62-2.272-1.07-3.723-1.07-2.953 0-4.722 1.68-4.722 3.59 0 2.157 1.371 2.91 3.626 3.546l.973.274c1.689.478 1.998.902 1.998 1.556 0 1.097-.831 1.433-2.07 1.433-1.556 0-3.457-.911-4.35-2.025-.08-.098-.177-.053-.177.062v2.423c0 .097.01.141.08.22.743.814 2.52 1.53 4.59 1.53 2.546 0 4.456-1.485 4.456-3.784 0-1.787-1.052-2.865-3.625-3.635m10.107-1.76c-1.68 0-2.653 1.026-3.219 2.052V9.376c0-.08-.044-.124-.124-.124h-2.22c-.079 0-.123.044-.123.124V20.72c0 .08.044.124.124.124h2.22c.079 0 .123-.044.123-.124v-4.536c.566 1.025 1.521 2.034 3.237 2.034 2.264 0 3.89-1.955 3.89-4.581s-1.644-4.545-3.908-4.545m-.654 6.986c-1.185 0-2.211-1.167-2.618-2.458.407-1.362 1.344-2.405 2.618-2.405 1.211 0 2.051.92 2.051 2.423s-.84 2.44-2.051 2.44m40.633-6.826h-2.264c-.08 0-.115.017-.15.097l-2.282 5.483-2.29-5.483c-.035-.08-.07-.097-.15-.097h-3.661v-.584c0-.955.645-1.397 1.476-1.397.496 0 1.035.256 1.415.486.089.053.15-.008.115-.088l-.796-1.901a.26.26 0 0 0-.124-.133c-.389-.203-1.025-.38-1.644-.38-1.875 0-2.954 1.432-2.954 3.254v.743h-1.503c-.08 0-.124.044-.124.124v1.768c0 .08.044.124.124.124h1.503v6.668c0 .08.044.123.124.123h2.264c.08 0 .124-.044.124-.123v-6.668h1.936l2.812 6.11-1.512 3.325c-.044.098.009.142.097.142h2.414c.08 0 .116-.018.15-.097l4.997-11.355c.035-.08-.009-.141-.097-.141M54.964 9.04c-2.865 0-4.837 2.025-4.837 4.616 0 2.573 1.971 4.616 4.837 4.616 2.856 0 4.846-2.043 4.846-4.616 0-2.591-1.99-4.616-4.846-4.616m.008 7.065c-1.37 0-2.343-1.043-2.343-2.45 0-1.405.973-2.449 2.343-2.449 1.362 0 2.335 1.043 2.335 2.45 0 1.406-.973 2.45-2.335 2.45m33.541-6.334a1.24 1.24 0 0 0-.483-.471 1.4 1.4 0 0 0-.693-.17q-.384 0-.693.17a1.24 1.24 0 0 0-.484.471q-.174.302-.174.681 0 .375.174.677.175.3.484.471t.693.17.693-.17.483-.471.175-.676q0-.38-.175-.682m-.211 1.247a1 1 0 0 1-.394.39 1.15 1.15 0 0 1-.571.14 1.16 1.16 0 0 1-.576-.14 1 1 0 0 1-.391-.39 1.14 1.14 0 0 1-.14-.566q0-.316.14-.562t.391-.388.576-.14q.32 0 .57.14.253.141.395.39t.142.565q0 .312-.142.56m-19.835-5.78c-.85 0-1.468.6-1.468 1.396s.619 1.397 1.468 1.397c.866 0 1.485-.6 1.485-1.397 0-.796-.619-1.397-1.485-1.397m19.329 5.19a.31.31 0 0 0 .134-.262q0-.168-.132-.266-.132-.099-.381-.099h-.588v1.229h.284v-.489h.154l.374.489h.35l-.41-.518a.5.5 0 0 0 .215-.084m-.424-.109h-.26v-.3h.27q.12 0 .184.036a.12.12 0 0 1 .065.116.12.12 0 0 1-.067.111.4.4 0 0 1-.192.037M69.607 9.252h-2.263c-.08 0-.124.044-.124.124v8.56c0 .08.044.123.124.123h2.263c.08 0 .124-.044.124-.123v-8.56c0-.08-.044-.124-.124-.124m-3.333 6.605a2.1 2.1 0 0 1-1.053.257c-.725 0-1.185-.425-1.185-1.362v-3.484h2.211c.08 0 .124-.044.124-.124V9.376c0-.08-.044-.124-.124-.124h-2.21V6.944c0-.097-.063-.15-.15-.08l-3.954 3.113c-.053.044-.07.088-.07.16v1.007c0 .08.044.124.123.124h1.539v3.855c0 2.087 1.203 3.06 2.918 3.06.743 0 1.46-.194 1.884-.442.062-.035.07-.07.07-.133v-1.68c0-.088-.044-.115-.123-.07"
+                                transform="translate(-0.95,0)"></path>
+                        </svg>
+                    </div>
+                    <div class="box">
+                        <div class="homeicon">
+                            <svg data-encore-id="icon" fill="white" width="24px" role="img" aria-hidden="true"
+                                class="e-10451-icon" viewBox="0 0 24 24"
+                                style="--encore-icon-height: var(--encore-graphic-size-decorative-base); --encore-icon-width: var(--encore-graphic-size-decorative-base);">
+                                <path
+                                    d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732z">
+                                </path>
+                            </svg>
+                        </div>
+
+                        <div class="search">
+                            <div class="home">
+                                <svg data-encore-id="icon" width="24px" fill="white" role="img" aria-hidden="true"
+                                    class="e-10451-icon" viewBox="0 0 24 24"
+                                    style="--encore-icon-height: var(--encore-graphic-size-decorative-base); --encore-icon-width: var(--encore-graphic-size-decorative-base);">
+                                    <path
+                                        d="M10.533 1.27893C5.35215 1.27893 1.12598 5.41887 1.12598 10.5579C1.12598 15.697 5.35215 19.8369 10.533 19.8369C12.767 19.8369 14.8235 19.0671 16.4402 17.7794L20.7929 22.132C21.1834 22.5226 21.8166 22.5226 22.2071 22.132C22.5976 21.7415 22.5976 21.1083 22.2071 20.7178L17.8634 16.3741C19.1616 14.7849 19.94 12.7634 19.94 10.5579C19.94 5.41887 15.7138 1.27893 10.533 1.27893ZM3.12598 10.5579C3.12598 6.55226 6.42768 3.27893 10.533 3.27893C14.6383 3.27893 17.94 6.55226 17.94 10.5579C17.94 14.5636 14.6383 17.8369 10.533 17.8369C6.42768 17.8369 3.12598 14.5636 3.12598 10.5579Z">
+                                    </path>
+                                </svg>
+                                <input type="text" placeholder="What do you want to play?" class="searchbar">
+                                <div style="height: 24px; border: 1px solid grey;"></div>
+                                <svg data-encore-id="icon" width="24px" fill="white" role="img" aria-hidden="true"
+                                    class="e-10451-icon" viewBox="0 0 24 24"
+                                    style="--encore-icon-height: var(--encore-graphic-size-decorative-base); --encore-icon-width: var(--encore-graphic-size-decorative-base);">
+                                    <path
+                                        d="M4 2a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v4H4zM1.513 9.37A1 1 0 0 1 2.291 9H21.71a1 1 0 0 1 .978 1.208l-2.17 10.208A2 2 0 0 1 18.562 22H5.438a2 2 0 0 1-1.956-1.584l-2.17-10.208a1 1 0 0 1 .201-.837zM12 17.834c1.933 0 3.5-1.044 3.5-2.333s-1.567-2.333-3.5-2.333S8.5 14.21 8.5 15.5s1.567 2.333 3.5 2.333z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="right">
+                    <div class="box1">
+                        <a class="box11" href="" style=" text-decoration: none; ">premium</a>
+                        <a class="box11" href="" style=" text-decoration: none;">support</a>
+                        <a class="box11" href="" style="text-decoration: none;">download</a>
+                    </div>
+                    <div style="border: 1px solid grey; height:24px ;"></div>
+                    <a class="box11" href="" style="text-decoration: none;">install app</a>
+
+                    <div class="box2">
+                        <a class="box11" href="" style="text-decoration: none;">sign up</a>
+
+                        <button class="login">login</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="screennav">
+
+            <div>
+                <svg role="img" viewBox="0 0 88 24" fill="white" class="e-10451-logo" aria-label="Spotify"
+                    aria-hidden="false" data-testid="spotify-icon" height="24" data-encore-id="logoSpotify"
+                    style="--encore-logo-fill-color: var(--text-base);">
+                    <title>Spotify</title>
+                    <path
+                        d="M13.427.01C6.805-.253 1.224 4.902.961 11.524.698 18.147 5.853 23.728 12.476 23.99c6.622.263 12.203-4.892 12.466-11.514S20.049.272 13.427.01m5.066 17.579a.717.717 0 0 1-.977.268 14.4 14.4 0 0 0-5.138-1.747 14.4 14.4 0 0 0-5.42.263.717.717 0 0 1-.338-1.392c1.95-.474 3.955-.571 5.958-.29 2.003.282 3.903.928 5.647 1.92a.717.717 0 0 1 .268.978m1.577-3.15a.93.93 0 0 1-1.262.376 17.7 17.7 0 0 0-5.972-1.96 17.7 17.7 0 0 0-6.281.238.93.93 0 0 1-1.11-.71.93.93 0 0 1 .71-1.11 19.5 19.5 0 0 1 6.94-.262 19.5 19.5 0 0 1 6.599 2.165c.452.245.62.81.376 1.263m1.748-3.551a1.147 1.147 0 0 1-1.546.488 21.4 21.4 0 0 0-6.918-2.208 21.4 21.4 0 0 0-7.259.215 1.146 1.146 0 0 1-.456-2.246 23.7 23.7 0 0 1 8.034-.24 23.7 23.7 0 0 1 7.657 2.445c.561.292.78.984.488 1.546m13.612-.036-.832-.247c-1.67-.495-2.14-.681-2.14-1.353 0-.637.708-1.327 2.264-1.327 1.539 0 2.839.752 3.51 1.31.116.096.24.052.24-.098V6.935c0-.097-.027-.15-.098-.203-.83-.62-2.272-1.07-3.723-1.07-2.953 0-4.722 1.68-4.722 3.59 0 2.157 1.371 2.91 3.626 3.546l.973.274c1.689.478 1.998.902 1.998 1.556 0 1.097-.831 1.433-2.07 1.433-1.556 0-3.457-.911-4.35-2.025-.08-.098-.177-.053-.177.062v2.423c0 .097.01.141.08.22.743.814 2.52 1.53 4.59 1.53 2.546 0 4.456-1.485 4.456-3.784 0-1.787-1.052-2.865-3.625-3.635m10.107-1.76c-1.68 0-2.653 1.026-3.219 2.052V9.376c0-.08-.044-.124-.124-.124h-2.22c-.079 0-.123.044-.123.124V20.72c0 .08.044.124.124.124h2.22c.079 0 .123-.044.123-.124v-4.536c.566 1.025 1.521 2.034 3.237 2.034 2.264 0 3.89-1.955 3.89-4.581s-1.644-4.545-3.908-4.545m-.654 6.986c-1.185 0-2.211-1.167-2.618-2.458.407-1.362 1.344-2.405 2.618-2.405 1.211 0 2.051.92 2.051 2.423s-.84 2.44-2.051 2.44m40.633-6.826h-2.264c-.08 0-.115.017-.15.097l-2.282 5.483-2.29-5.483c-.035-.08-.07-.097-.15-.097h-3.661v-.584c0-.955.645-1.397 1.476-1.397.496 0 1.035.256 1.415.486.089.053.15-.008.115-.088l-.796-1.901a.26.26 0 0 0-.124-.133c-.389-.203-1.025-.38-1.644-.38-1.875 0-2.954 1.432-2.954 3.254v.743h-1.503c-.08 0-.124.044-.124.124v1.768c0 .08.044.124.124.124h1.503v6.668c0 .08.044.123.124.123h2.264c.08 0 .124-.044.124-.123v-6.668h1.936l2.812 6.11-1.512 3.325c-.044.098.009.142.097.142h2.414c.08 0 .116-.018.15-.097l4.997-11.355c.035-.08-.009-.141-.097-.141M54.964 9.04c-2.865 0-4.837 2.025-4.837 4.616 0 2.573 1.971 4.616 4.837 4.616 2.856 0 4.846-2.043 4.846-4.616 0-2.591-1.99-4.616-4.846-4.616m.008 7.065c-1.37 0-2.343-1.043-2.343-2.45 0-1.405.973-2.449 2.343-2.449 1.362 0 2.335 1.043 2.335 2.45 0 1.406-.973 2.45-2.335 2.45m33.541-6.334a1.24 1.24 0 0 0-.483-.471 1.4 1.4 0 0 0-.693-.17q-.384 0-.693.17a1.24 1.24 0 0 0-.484.471q-.174.302-.174.681 0 .375.174.677.175.3.484.471t.693.17.693-.17.483-.471.175-.676q0-.38-.175-.682m-.211 1.247a1 1 0 0 1-.394.39 1.15 1.15 0 0 1-.571.14 1.16 1.16 0 0 1-.576-.14 1 1 0 0 1-.391-.39 1.14 1.14 0 0 1-.14-.566q0-.316.14-.562t.391-.388.576-.14q.32 0 .57.14.253.141.395.39t.142.565q0 .312-.142.56m-19.835-5.78c-.85 0-1.468.6-1.468 1.396s.619 1.397 1.468 1.397c.866 0 1.485-.6 1.485-1.397 0-.796-.619-1.397-1.485-1.397m19.329 5.19a.31.31 0 0 0 .134-.262q0-.168-.132-.266-.132-.099-.381-.099h-.588v1.229h.284v-.489h.154l.374.489h.35l-.41-.518a.5.5 0 0 0 .215-.084m-.424-.109h-.26v-.3h.27q.12 0 .184.036a.12.12 0 0 1 .065.116.12.12 0 0 1-.067.111.4.4 0 0 1-.192.037M69.607 9.252h-2.263c-.08 0-.124.044-.124.124v8.56c0 .08.044.123.124.123h2.263c.08 0 .124-.044.124-.123v-8.56c0-.08-.044-.124-.124-.124m-3.333 6.605a2.1 2.1 0 0 1-1.053.257c-.725 0-1.185-.425-1.185-1.362v-3.484h2.211c.08 0 .124-.044.124-.124V9.376c0-.08-.044-.124-.124-.124h-2.21V6.944c0-.097-.063-.15-.15-.08l-3.954 3.113c-.053.044-.07.088-.07.16v1.007c0 .08.044.124.123.124h1.539v3.855c0 2.087 1.203 3.06 2.918 3.06.743 0 1.46-.194 1.884-.442.062-.035.07-.07.07-.133v-1.68c0-.088-.044-.115-.123-.07"
+                        transform="translate(-0.95,0)"></path>
+                </svg>
+            </div>
+            <div class="screenright">
+                <button class="login"><b>Open App</b></button>
+                <svg data-encore-id="icon" fill="white" role="img" aria-hidden="true" class="e-10451-icon"
+                    viewBox="0 0 24 24"
+                    style="--encore-icon-height: var(--encore-graphic-size-decorative-base); --encore-icon-width: var(--encore-graphic-size-decorative-base);">
+                    <path d="M21 6H3V4h18zm0 14H3v-2h18zm0-7H3v-2h18z"></path>
+                </svg>
+
+            </div>
+
+        </div>
+
+    </header>
+    <main>
+        <div class="second">
+            <div class="st">
+                <header>
+                    <div class="library">
+                        <P s>Your Library</P>
+                        <div class="plus">
+
+                            <svg data-encore-id="icon" role="img" fill="white" aria-hidden="true"
+                                class="e-10451-icon GorxihKONk8nwCGm" viewBox="0 0 16 16" style="width :15px;">
+                                <path
+                                    d="M15.25 8a.75.75 0 0 1-.75.75H8.75v5.75a.75.75 0 0 1-1.5 0V8.75H1.5a.75.75 0 0 1 0-1.5h5.75V1.5a.75.75 0 0 1 1.5 0v5.75h5.75a.75.75 0 0 1 .75.75"
+                                    style="width: 20px;"></path>
+
+                            </svg>
+                            <P><B>create</B></P>
+                        </div>
+                </header>
+
+                <div class="playlist">
+                    <div class="play1">
+                        <P style="font-size:16px;"><b>create your first palylist</b></P>
+                        <P>it's easy we'll help you</P>
+                        <div class="play1box">
+                            <p><b>create playlist</b></P>
+                        </div>
+                    </div>
+                    <div class="play1">
+
+                        <P style="font-size:16px;"><b>Let's find some podcast to follow</b></P>
+                        <P>it's easy we'll help you</P>
+                        <div class="play1box">
+                            <p><b>Browse Podcasts</b></P>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <footer>
+                    <div class="footbox">
+
+                        <div class="fotty">
+                            <a href="" style=" text-decoration: none; ">legal</a>
+                            <a href="" style=" text-decoration: none; ">Safety & Privacy Center</a>
+
+                        </div>
+                        <div class="fotty">
+                            <a href="" style=" text-decoration: none; ">Privacy Policy</a>
+                            <a href="" style=" text-decoration: none; ">Cookies</a>
+                            <a href="" style=" text-decoration: none; ">About Ads</a>
+
+                        </div>
+
+                        <div class="fotty"><a href="" style=" text-decoration: none; ">Accessibility</a></div>
+
+
+
+
+                    </div>
+                    <a class="cookies" href="" style=" text-decoration: none; ">Cookies</a>
+                    <button class="eng">
+                        <svg data-encore-id="icon" fill="white" role="img" aria-hidden="true" class="e-10451-icon"
+                            viewBox="0 0 16 16" style="width:24px">
+                            <path
+                                d="M8.152 16H8a8 8 0 1 1 .152 0m-.41-14.202c-.226.273-.463.713-.677 1.323-.369 1.055-.626 2.496-.687 4.129h3.547c-.06-1.633-.318-3.074-.687-4.129-.213-.61-.45-1.05-.676-1.323-.194-.235-.326-.285-.385-.296h-.044c-.055.007-.19.052-.391.296M4.877 7.25c.062-1.771.34-3.386.773-4.624q.148-.427.329-.806a6.51 6.51 0 0 0-4.436 5.43zm-3.334 1.5a6.51 6.51 0 0 0 4.436 5.43 8 8 0 0 1-.33-.806c-.433-1.238-.71-2.853-.772-4.624zm4.835 0c.061 1.633.318 3.074.687 4.129.214.61.451 1.05.677 1.323.202.244.336.29.391.297l.044-.001c.06-.01.19-.061.385-.296.226-.273.463-.713.676-1.323.37-1.055.626-2.496.687-4.129zm5.048 0c-.061 1.771-.339 3.386-.772 4.624q-.123.353-.268.674a6.5 6.5 0 0 0 4.071-5.298zm3.031-1.5a6.51 6.51 0 0 0-4.071-5.298q.145.322.268.674c.433 1.238.711 2.853.772 4.624z">
+                            </path>
+                        </svg>
+                        English
+                    </button>
+                </footer>
+            </div>
+            <div class="nd">
+
+                <div class="trending">
+                    <b>Trending songs</b>
+
+                </div>
+                <div class="trendsong">
+
+
+                </div>
+
+
+
+            </div>
+        </div>
+    </main>
+
+    <div class="screenfoot">
+        <div class="footybox">
+            <svg data-encore-id="icon" fill="#b3b3b3" role="img" aria-hidden="true" class="e-10451-icon"
+                style="--encore-icon-height:var(--encore-graphic-size-decorative-base);--encore-icon-width:var(--encore-graphic-size-decorative-base)"
+                viewBox="0 0 24 24">
+                <path
+                    d="M13.5 1.515a3 3 0 0 0-3 0L3 5.845a2 2 0 0 0-1 1.732V21a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-6h4v6a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V7.577a2 2 0 0 0-1-1.732z">
+                </path>
+            </svg>
+            home
+        </div>
+        <div class="footybox">
+            <svg data-encore-id="icon" fill="#b3b3b3" role="img" aria-hidden="true" class="e-10451-icon"
+                style="--encore-icon-height:var(--encore-graphic-size-decorative-base);--encore-icon-width:var(--encore-graphic-size-decorative-base)"
+                viewBox="0 0 24 24">
+                <path
+                    d="M10.533 1.27893C5.35215 1.27893 1.12598 5.41887 1.12598 10.5579C1.12598 15.697 5.35215 19.8369 10.533 19.8369C12.767 19.8369 14.8235 19.0671 16.4402 17.7794L20.7929 22.132C21.1834 22.5226 21.8166 22.5226 22.2071 22.132C22.5976 21.7415 22.5976 21.1083 22.2071 20.7178L17.8634 16.3741C19.1616 14.7849 19.94 12.7634 19.94 10.5579C19.94 5.41887 15.7138 1.27893 10.533 1.27893ZM3.12598 10.5579C3.12598 6.55226 6.42768 3.27893 10.533 3.27893C14.6383 3.27893 17.94 6.55226 17.94 10.5579C17.94 14.5636 14.6383 17.8369 10.533 17.8369C6.42768 17.8369 3.12598 14.5636 3.12598 10.5579Z">
+                </path>
+            </svg>
+            search
+        </div>
+        <div class="footybox">
+            <svg data-encore-id="icon" fill="#b3b3b3" role="img" aria-hidden="true" class="e-10451-icon"
+                style="--encore-icon-height:var(--encore-graphic-size-decorative-base);--encore-icon-width:var(--encore-graphic-size-decorative-base)"
+                viewBox="0 0 24 24">
+                <path
+                    d="M14.5 2.134a1 1 0 0 1 1 0l6 3.464a1 1 0 0 1 .5.866V21a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V3a1 1 0 0 1 .5-.866M16 4.732V20h4V7.041zM3 22a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1m6 0a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1">
+                </path>
+            </svg>
+            Your library
+        </div>
+        <div class="footybox">
+            <svg data-encore-id="icon" fill="#b3b3b3" role="img" aria-hidden="true" class="e-10451-icon"
+                style="--encore-icon-height:var(--encore-graphic-size-decorative-base);--encore-icon-width:var(--encore-graphic-size-decorative-base)"
+                viewBox="0 0 24 24">
+                <path
+                    d="M12.438 1.009C6.368.769 1.251 5.494 1.008 11.565c-.24 6.07 4.485 11.186 10.556 11.426 6.07.242 11.185-4.484 11.427-10.554S18.507 1.251 12.438 1.009m4.644 16.114a.657.657 0 0 1-.897.246 13.2 13.2 0 0 0-4.71-1.602 13.2 13.2 0 0 0-4.968.242.658.658 0 0 1-.31-1.278 14.5 14.5 0 0 1 5.46-.265c1.837.257 3.579.851 5.177 1.76.315.178.425.58.246.896zm1.445-2.887a.853.853 0 0 1-1.158.344 16.2 16.2 0 0 0-5.475-1.797 16.2 16.2 0 0 0-5.758.219.855.855 0 0 1-1.018-.65.85.85 0 0 1 .65-1.018 17.9 17.9 0 0 1 6.362-.241 17.9 17.9 0 0 1 6.049 1.985c.415.224.57.743.344 1.158zm1.602-3.255a1.05 1.05 0 0 1-1.418.448 19.7 19.7 0 0 0-6.341-2.025 19.6 19.6 0 0 0-6.655.199 1.05 1.05 0 1 1-.417-2.06 21.7 21.7 0 0 1 7.364-.22 21.7 21.7 0 0 1 7.019 2.24c.515.268.715.903.448 1.418">
+                </path>
+            </svg>
+            premium
+        </div>
+
+    </div>
+
+    <div class="player">
+        <div class="playname">
+
+        </div>
+        <div class="playerup">
+
+            <div class="playbox">
+                <svg class="previous" xmlns="http://www.w3.org/2000/svg" fill="#000000" viewBox="0 0 24 24">
+                    <path
+                        d="M12,1A11,11,0,1,0,23,12,11.013,11.013,0,0,0,12,1Zm0,20a9,9,0,1,1,9-9A9.01,9.01,0,0,1,12,21Zm-2-9,6-4v8ZM7,8H9v8H7Z" />
+                </svg>
+                <div class="play">
+                <svg  xmlns="http://www.w3.org/2000/svg" class ="play11" viewBox="0 0 24 24" fill="none">
+                    <circle opacity="0.5" cx="12" cy="12" r="10" stroke="#1C274C" stroke-width="1.5" />
+                    <path
+                        d="M13.8876 9.9348C14.9625 10.8117 15.5 11.2501 15.5 12C15.5 12.7499 14.9625 13.1883 13.8876 14.0652C13.5909 14.3073 13.2966 14.5352 13.0261 14.7251C12.7888 14.8917 12.5201 15.064 12.2419 15.2332C11.1695 15.8853 10.6333 16.2114 10.1524 15.8504C9.6715 15.4894 9.62779 14.7336 9.54038 13.2222C9.51566 12.7947 9.5 12.3757 9.5 12C9.5 11.6243 9.51566 11.2053 9.54038 10.7778C9.62779 9.26636 9.6715 8.51061 10.1524 8.1496C10.6333 7.78859 11.1695 8.11466 12.2419 8.76679C12.5201 8.93597 12.7888 9.10831 13.0261 9.27492C13.2966 9.46483 13.5909 9.69274 13.8876 9.9348Z"
+                        stroke="#1C274C" stroke-width="1.5" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" class="pause" viewBox="0 0 24 24" fill="none">
+<circle opacity="0.5" cx="12" cy="12" r="10" stroke="#1C274C" stroke-width="1.5"/>
+<path d="M8 9.5C8 9.03406 8 8.80109 8.07612 8.61732C8.17761 8.37229 8.37229 8.17761 8.61732 8.07612C8.80109 8 9.03406 8 9.5 8C9.96594 8 10.1989 8 10.3827 8.07612C10.6277 8.17761 10.8224 8.37229 10.9239 8.61732C11 8.80109 11 9.03406 11 9.5V14.5C11 14.9659 11 15.1989 10.9239 15.3827C10.8224 15.6277 10.6277 15.8224 10.3827 15.9239C10.1989 16 9.96594 16 9.5 16C9.03406 16 8.80109 16 8.61732 15.9239C8.37229 15.8224 8.17761 15.6277 8.07612 15.3827C8 15.1989 8 14.9659 8 14.5V9.5Z" stroke="#1C274C" stroke-width="1.5"/>
+<path d="M13 9.5C13 9.03406 13 8.80109 13.0761 8.61732C13.1776 8.37229 13.3723 8.17761 13.6173 8.07612C13.8011 8 14.0341 8 14.5 8C14.9659 8 15.1989 8 15.3827 8.07612C15.6277 8.17761 15.8224 8.37229 15.9239 8.61732C16 8.80109 16 9.03406 16 9.5V14.5C16 14.9659 16 15.1989 15.9239 15.3827C15.8224 15.6277 15.6277 15.8224 15.3827 15.9239C15.1989 16 14.9659 16 14.5 16C14.0341 16 13.8011 16 13.6173 15.9239C13.3723 15.8224 13.1776 15.6277 13.0761 15.3827C13 15.1989 13 14.9659 13 14.5V9.5Z" stroke="#1C274C" stroke-width="1.5"/>
+</svg>
+                </div>
+                <svg class="next" xmlns="http://www.w3.org/2000/svg" fill="#000000" viewBox="0 0 24 24">
+                    <path
+                        d="M12,23A11,11,0,1,0,1,12,11.013,11.013,0,0,0,12,23ZM12,3a9,9,0,1,1-9,9A9.01,9.01,0,0,1,12,3Zm2,9L8,16V8Zm3,4H15V8h2Z" />
+                </svg>
+            </div>
+        </div>
+        <div class="playerdown">
+            <div class="line">
+
+            </div>
+            <div class="dot">
+
+            </div>
+        </div>
+        <div class="playtime">
+
+        </div>
+
+    </div>
+
+
+
+    </div>
+
+    <script>
+
+        let currentsong = new Audio();
+        let listened = []
+        let songname = []
+        let num = -1;
+        async function getsong() {
+            let a = await fetch("http://127.0.0.1:3000/projects/spotify/songs/")
+            let response = await a.text()
+
+            let div = document.createElement("div")
+            div.innerHTML = response
+
+
+
+            let as = div.getElementsByTagName("a")
+            let song = []
+            let name = []
+            for (let i = 0; i < as.length; i++) {
+                let element = as[i]
+                if (element.href.endsWith("mp3")) {
+                    song.push(element.href)
+                    name.push(element.innerText.split("(")[0])
+
+                }
+            }
+
+            return song;
+        }
+
+
+
+        async function getsongname() {
+            let a = await fetch("http://127.0.0.1:3000/projects/spotify/songs/")
+            let response = await a.text()
+
+            let div = document.createElement("div")
+            div.innerHTML = response
+
+
+
+            let as = div.getElementsByTagName("a")
+            let song = []
+            let name = []
+            for (let i = 0; i < as.length; i++) {
+                let element = as[i]
+                if (element.href.endsWith("mp3")) {
+                    song.push(element.href)
+                    name.push(element.innerText.split("(")[0])
+
+                }
+            }
+
+            return name;
+        }
+        async function getsongimage() {
+            let a = await fetch("http://127.0.0.1:3000/projects/spotify/images/")
+            let response = await a.text()
+
+            let div = document.createElement("div")
+            div.innerHTML = response
+
+
+
+            let as = div.getElementsByTagName("a")
+            let image = []
+            let name = []
+            for (let i = 0; i < as.length; i++) {
+                let element = as[i]
+                if (element.href.endsWith("jpeg")) {
+                    image.push(element.href)
+                    name.push(element.innerText.split("(")[0])
+
+                }
+            }
+
+            return image;
+        }
+
+
+
+        async function songsnum() {
+            let song = await getsong()
+            return song.length
+
+
+        }
+        async function songs(a) {
+            let song = await getsong()
+            return song[a]
+
+        }
+        async function songsname(a) {
+            let name = await getsongname()
+
+            return name[a]
+
+        }
+        async function songsimage(a) {
+            let image = await getsongimage()
+
+            return image[a]
+
+        }
+        async function playmusic(a) {
+
+            currentsong.src = await songs(a)
+            currentsong.play();
+             document.querySelector(".play11").style.display = "none";
+            document.querySelector(".pause").style.display = "inline-flex";
+
+            if (listened.length == 0) {
+                num++
+                listened.push(a)
+                songname.push(await songsname(a))
+            }
+
+
+
+
+
+            if (!listened.includes(a)) {
+                num++
+                listened.push(a)
+                songname.push(await songsname(a))
+            }
+            console.log(listened)
+            console.log(songname)
+            console.log(num)
+
+        }
+
+
+
+        async function box(a) {
+            let b = document.createElement("span")
+            b.className = `songbox songbox${a} `
+
+            b.innerHTML = `
+      <div class="playicon">
+                        <svg data-encore-id="icon" class="playicon1" role="img" aria-hidden="true" viewBox="0 0 24 24"
+                            fill="black"
+                            style="width:38px; height:38px; background:#1ED760; border-radius:50%; display:flex; justify-content:center; align-items:center; ">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg>
+                    </div>
+                    
+                    <div class="trendbox">
+                        <div class="songimg songimg${a}">boxx</div>
+
+                    </div>
+
+
+                    <div class="trendname trendname${a}">
+                        
+                    </div>
+
+                `
+            await document.querySelector(".trendsong").append(b)
+            document.querySelector(`.trendname${a}`).innerHTML = await songsname(a)
+            document.querySelector(`.songimg${a}`).innerHTML = `<img src= "${await songsimage(a)} " class="poster" >`
+            document.querySelector(`.songbox${a}`).addEventListener("click", async () => {
+
+                document.querySelector(".player").style.display = "inline-flex";
+                await playmusic(a)
+                document.querySelector(`.playname`).textContent = (await songsname(a))
+                if (num == 0) {
+                    document.querySelector(".previous").style.display = "none";
+                } else {
+                    document.querySelector(".previous").style.display = "inline-flex";
+                }
+                if (num == listened.length - 1) {
+                    document.querySelector(".next").style.display = "none";
+                } else {
+                    document.querySelector(".next").style.display = "inline-flex";
+                }
+            });
+        }
+
+        document.querySelector(`.play`).addEventListener("click", async () => {
+            if (currentsong.paused) {
+                currentsong.play();
+                 document.querySelector(".play11").style.display = "none";
+            document.querySelector(".pause").style.display = "inline-flex";
+               
+            } else {
+                currentsong.pause();
+                document.querySelector(".pause").style.display = "none";
+                document.querySelector(".play11").style.display = "inline-flex";
+
+            }
+        });
+        document.querySelector(`.previous`).addEventListener("click", async () => {
+            if (listened.length > 0) {
+
+                num--;
+                playmusic(listened[num]);
+                document.querySelector(".playname").textContent = songname[num];
+                if (num != listened.length) {
+                    document.querySelector(".next").style.display = "inline-flex";
+                }
+                if (num == 0) {
+                    document.querySelector(".previous").style.display = "none";
+                } else if (num != 0) {
+                    document.querySelector(".previous").style.display = "inline-flex";
+                }
+            }
+
+        });
+
+        document.querySelector(`.next`).addEventListener("click", async () => {
+            if (listened.length < await songsnum()) {
+                num++;
+
+                playmusic(listened[num]);
+                document.querySelector(".playname").textContent = songname[num];
+                if (num != 0) {
+                    document.querySelector(".previous").style.display = "inline-flex";
+                }
+                if (num == listened.length - 1) {
+                    document.querySelector(".next").style.display = "none";
+                }
+            }
+        });
+
+        async function boxes() {
+            let total = await songsnum()
+            for (let i = 0; i < total; i++) {
+                await box(i)
+
+            }
+
+        }
+        async function main() {
+            await boxes()
+        }
+        main()
+
+
+
+
+
+
+
+
+
+    </script>
+
+
+
+</body>
+
+</html>
