@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .main {
+            background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/81b52f88-dc76-488d-a939-0cf13a260a6e/web/IN-en-20260622-TRIFECTA-perspective_d39d60ef-cb5a-4793-9546-0a8d9a87948e_large.jpg");
+            background-position: center center;
+            background-size: max(1200px, 100vw);
+            background-repeat: no-repeat;
+            height: 644px;
+            position: relative;
+
+
+
+
+        }
+
+        .box {
+            height: 644px;
+            width: 100%;
+            opacity: 0.69;
+            position: absolute;
+            top: 0;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .bar {
+
+            padding-top: 20px;
+            margin: auto;
+            position: relative;
+            width: 80vw;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+
+        .svg {
+            width: 160px;
+        }
+
+        .select {
+            padding: 9px 13px;
+            background-color: #00000066;
+            color: white;
+
+        }
+
+        .text {
+            position: relative;
+            height: calc(100% - 51px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            gap: 15px;
+            font-family: Netflix Sans;
+        }
+
+        .big1 {
+            font-size: xxx-large;
+
+            text-align: center;
+            color: white;
+            position: relative;
+
+
+        }
+
+        .subscription {
+            display: flex;
+            gap: 5px;
+        }
+
+        .big {
+            padding: 0px 14px;
+        }
+
+        
+
+        .big3 {
+            text-align: center;
+        }
+
+        button {
+            padding: 9px 13px;
+            background-color: red;
+            color: white;
+            border-radius: 10px;
+
+        }
+
+        .search {
+            border-radius: 6px;
+        }
+
+
+
+        .trending {
+            font-size: x-large;
+            font-weight: 600;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding-top: 38px;
+            padding-bottom: 16px;
+        }
+
+        .seperation {
+            border: 3px solid #484646;
+        }
+
+
+
+        .second {
+            position: relative;
+            font-family: 'Poppins', sans-serif;
+            padding: 21px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 70vw;
+            margin: auto
+        }
+
+        .second1 {
+
+            color: white;
+
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+
+
+            font-size: 25px;
+        }
+
+        .second1 :nth-child(1) {
+
+
+            position: relative;
+
+            font-size: 55px;
+        }
+
+
+
+        .second2 {
+            position: relative;
+
+
+        }
+
+        img {
+            position: relative;
+
+            width: 569px;
+
+        }
+
+        video {
+            position: absolute;
+
+            width: 415px;
+            left: 75px;
+            top: 88px;
+        }
+
+        @media screen and (max-width:1150px) {
+            .second {
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+
+            .second1 {
+                font-size: 14px;
+            }
+
+            .second1 :nth-child(1) {
+                padding-top: 26px;
+                font-size: 31px;
+            }
+
+            .btn {
+                padding: 5px 5px;
+            }
+
+            .svg {
+                width: 88px;
+            }
+
+            .select {
+                padding: 5px 5px;
+            }
+
+            img {
+
+
+                width: 300px;
+
+            }
+
+            video {
+
+
+                width: 216px;
+                left: 42px;
+                top: 48px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="box"></div>
+        <div class="bar">
+            <div class="logo">
+                <svg class="svg" style=" fill:red; " viewBox="0 0 111 30" version="1.1"
+                    xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
+                    role="img" class="default-ltr-iqcdef-cache-17hp4kx e38gzvf2">
+                    <g>
+                        <path
+                            d="M105.06233,14.2806261 L110.999156,30 C109.249227,29.7497422 107.500234,29.4366857 105.718437,29.1554972 L102.374168,20.4686475 L98.9371075,28.4375293 C97.2499766,28.1563408 95.5928391,28.061674 93.9057081,27.8432843 L99.9372012,14.0931671 L94.4680851,-5.68434189e-14 L99.5313525,-5.68434189e-14 L102.593495,7.87421502 L105.874965,-5.68434189e-14 L110.999156,-5.68434189e-14 L105.06233,14.2806261 Z M90.4686475,-5.68434189e-14 L85.8749649,-5.68434189e-14 L85.8749649,27.2499766 C87.3746368,27.3437061 88.9371075,27.4055675 90.4686475,27.5930265 L90.4686475,-5.68434189e-14 Z M81.9055207,26.93692 C77.7186241,26.6557316 73.5307901,26.4064111 69.250164,26.3117443 L69.250164,-5.68434189e-14 L73.9366389,-5.68434189e-14 L73.9366389,21.8745899 C76.6248008,21.9373887 79.3120255,22.1557784 81.9055207,22.2804387 L81.9055207,26.93692 Z M64.2496954,10.6561065 L64.2496954,15.3435186 L57.8442216,15.3435186 L57.8442216,25.9996251 L53.2186709,25.9996251 L53.2186709,-5.68434189e-14 L66.3436123,-5.68434189e-14 L66.3436123,4.68741213 L57.8442216,4.68741213 L57.8442216,10.6561065 L64.2496954,10.6561065 Z M45.3435186,4.68741213 L45.3435186,26.2498828 C43.7810479,26.2498828 42.1876465,26.2498828 40.6561065,26.3117443 L40.6561065,4.68741213 L35.8121661,4.68741213 L35.8121661,-5.68434189e-14 L50.2183897,-5.68434189e-14 L50.2183897,4.68741213 L45.3435186,4.68741213 Z M30.749836,15.5928391 C28.687787,15.5928391 26.2498828,15.5928391 24.4999531,15.6875059 L24.4999531,22.6562939 C27.2499766,22.4678976 30,22.2495079 32.7809542,22.1557784 L32.7809542,26.6557316 L19.812541,27.6876933 L19.812541,-5.68434189e-14 L32.7809542,-5.68434189e-14 L32.7809542,4.68741213 L24.4999531,4.68741213 L24.4999531,10.9991564 C26.3126816,10.9991564 29.0936358,10.9054269 30.749836,10.9054269 L30.749836,15.5928391 Z M4.78114163,12.9684132 L4.78114163,29.3429562 C3.09401069,29.5313525 1.59340144,29.7497422 0,30 L0,-5.68434189e-14 L4.4690224,-5.68434189e-14 L10.562377,17.0315868 L10.562377,-5.68434189e-14 L15.2497891,-5.68434189e-14 L15.2497891,28.061674 C13.5935889,28.3437998 11.906458,28.4375293 10.1246602,28.6868498 L4.78114163,12.9684132 Z">
+                        </path>
+                    </g>
+                </svg>
+            </div>
+            <div class="search">
+                <select class="select" name="language" id="language" >
+                    <option value="English">English</option>
+                    <option value="hindi">Hindi</option>
+
+                </select>
+                <button class="btn">
+                    sign in
+                </button>
+
+
+
+
+            </div>
+        </div>
+        <div class="text">
+            <div class="big big1">
+                Unlimited movies
+                shows, and more
+            </div>
+
+            <div class="big big2">
+                Starts at ₹149. Cancel at any time.
+            </div>
+
+            <div class="big big3">
+                Ready to watch? Enter your email to create or restart your membership
+
+            </div>
+            <div class="big subscription">
+                <input type="text" placeholder=" Email  Address"
+                    style="padding: 7px ; background-color: #00000066; color: white;">
+                <button style="padding:7px  ; background-color: red;"> Get started </button>
+            </div>
+        </div>
+    </div>
+    <div class="seperation"></div>
+
+
+    <div class="second">
+        <div class="second1">
+            <div>
+                <B>Enjoy on your TV</B>
+            </div>
+            <span>
+                Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.
+            </span>
+
+        </div>
+        <div class="second2">
+            <video class="w-full h-full object-contain cursor-pointer"
+                poster="https://api.memes.co.in/media/memesvideo/thumbnail/thumbnail_QmzJeZX.png" preload="metadata"
+                playsinline="" autoplay loop muted>
+                <source
+                    src="https://api.memes.co.in/media/memesvideo/watermarked/wm_Main_To_Thak_Gayi_Bhaishab_Meme_Download.mp4"
+                    type="video/mp4">Your browser does not support the video tag.
+            </video>
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png">
+        </div>
+
+    </div>
+    <div class="seperation"></div>
+
+    <div class="second">
+        <div class="second2">
+
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg">
+        </div>
+        <div class="second1">
+            <div>
+                <B>Download your shows to watch offline</B>
+            </div>
+            <span>
+                Save your favourites easily and always have something to watch.
+            </span>
+
+        </div>
+
+
+    </div>
+    <div class="seperation"></div>
+
+    <div class="second">
+        <div class="second1">
+            <div>
+                <B>Watch everywhere</B>
+            </div>
+            <span>
+                Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.
+
+            </span>
+
+        </div>
+        <div class="second2">
+            <video class="w-full h-full object-contain cursor-pointer"
+                poster="https://api.memes.co.in/media/memesvideo/thumbnail/thumbnail_SJkPeYZ.png" preload="metadata"
+                playsinline="" autoplay loop muted>
+                <source
+                    src="https://api.memes.co.in/media/memesvideo/watermarked/wm_Maa_Mujhe_Sab_Dikhai_De_Raha_Hai_Meme_Download.mp4"
+                    type="video/mp4">Your browser does not support the video tag.
+            </video>
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png">
+        </div>
+
+    </div>
+    <div class="seperation"></div>
+
+    <div class="second">
+        <div class="second2">
+
+            <img
+                src="https://occ-0-2849-3646.1.nflxso.net/dnm/api/v6/19OhWN2dO19C9txTON9tvTFtefw/AAAABVr8nYuAg0xDpXDv0VI9HUoH7r2aGp4TKRCsKNQrMwxzTtr-NlwOHeS8bCI2oeZddmu3nMYr3j9MjYhHyjBASb1FaOGYZNYvPBCL.png?r=54d">
+        </div>
+        <div class="second1">
+            <div>
+                <B>Create profiles for kids</B>
+            </div>
+            <span>
+                Send children on adventures with their favourite characters in a space made just for them—free with your
+                membership.
+
+            </span>
+
+        </div>
+
+
+    </div>
+    <div class="seperation"></div>
+
+</body>
+
+</html>
